@@ -1,0 +1,4 @@
+name: hello-world
+include: src
+depend: standard-library-2.4
+flags: -W all
